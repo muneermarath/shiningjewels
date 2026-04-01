@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 444.36 357.52">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="192.98" x2="175.5" y2="192.98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a2191f"/>
+      <stop offset="1" stop-color="#e91f2b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="154.86" x2="303.27" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="87.12" y1="68.62" x2="317.45" y2="68.62" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="260.02" y1="138.19" x2="396.38" y2="138.19" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="154.86" y1="195.22" x2="444.36" y2="195.22" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-5" d="M70.32,164c0,3.29,1.34,6.26,3.5,8.42,2.17,2.16,5.14,3.49,8.44,3.49h57.08c14.47,0,25.41,13.06,22.85,27.28l-6.78,37.71c-3.69,20.53-21.6,35.48-42.49,35.48H0l10.96-35.42,87.77,1.08c9.34.11,17.1-7.19,17.51-16.52v-.24c.3-6.35-4.8-11.67-11.17-11.67h-54.52c-15.14,0-26.8-13.33-24.75-28.3l3.97-29.07c3.65-26.74,26.52-46.67,53.56-46.67h92.18l-8.38,34.13h-76.47c-11.22,0-20.33,9.08-20.33,20.29Z"/>
+      <path class="cls-4" d="M197.44,109.57l-7.75,32.85h60l-22.9,89.13c-1.72,6.68-7.74,11.34-14.63,11.34h-48.28l-9.03,33.49h68.34c20.06,0,37.66-13.37,42.99-32.67l37.08-134.13h-105.83Z"/>
+      <path class="cls-3" d="M317.45,103.13c-61.42-78.18-173.19-25.08-225.35,6.45h-4.98c231.53-180.47,230.33-6.45,230.33-6.45Z"/>
+      <path class="cls-2" d="M260.02,7.81s100.01,10.3,84.52,97.25c-15.48,86.95-84.52,171.32-84.52,171.32,0,0,142.59-101.12,136.14-217.04,0,0-10.96-85.01-136.14-51.52Z"/>
+      <path class="cls-1" d="M416.81,32.93s84.85,128.48-261.96,324.59c0,0,395.52-129.45,261.96-324.59Z"/>
+    </g>
+  </g>
+</svg>
